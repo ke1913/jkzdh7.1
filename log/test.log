@@ -1,0 +1,5 @@
+2026-04-21 11:44:07 test_runner.py   [函数:test_case         ] [line:38 ] INFO -- 0.用例ID:2 模块:登录 场景:登录 标题:正常登录获取token
+2026-04-21 11:44:07 analyse_case.py  [函数:analyse_case      ] [line:44 ] INFO -- 1.解析请求数据, 请求数据为: {'method': 'post', 'url': 'https://adassetserver-cn-new-dev.changdu.ltd/Home/SsoLogin', 'headers': {'Accept': 'application/json, text/plain, */*'}, 'params': None, 'data': None, 'json': {'Code': '4ab6ea5c-f905-4570-aead-a197bb12566d.c1f0ee05-2e3c-456a-be8d-ccfaef0e6801.8781406c-800f-4038-9db9-9553b45892c9', 'SessionState': 'c1f0ee05-2e3c-456a-be8d-ccfaef0e6801', 'redirectUri': 'https://sc-test.changdu.ltd/login'}, 'files': None}
+2026-04-21 11:44:07 http_requester.py [函数:__send_request    ] [line:72 ] INFO -- 2.发送HTTP请求, 响应内容为: {'status_code': 200, 'json_data': {'statusCode': -1, 'statusMsg': '用户名或密码错误！'}, 'response_time': 237.43800000000002}
+2026-04-21 11:44:07 asserts.py       [函数:http_assert       ] [line:24 ] INFO -- 3.HTTP响应断言内容: 实际结果(200) == 预期结果(200)
+2026-04-21 11:44:07 conftest.py      [函数:pytest_sessionfinish] [line:13 ] INFO -- 开始执行最后的清理数据的工作！！！
